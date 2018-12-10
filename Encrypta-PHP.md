@@ -1,6 +1,6 @@
 # Let's use Encrypta with PHP!
 ## How it works
-**We recommend that you see the "How it works" topic before you begin.**
+**We recommend that you see the ["How it works" topic](https://github.com/jipacoding/encrypta/wiki/How-it-Works) before you begin.**
 
 This page shows the use of Encrypta with PHP.
 
@@ -60,7 +60,7 @@ Before use, you need a “Kutter”. Kutter is a key to encrypt and decrypt your
 ## Improved Usage
 For better security, you can define the rotation and encryption steps.
 
-**We recommend that you see the "How it works" topic before you begin.**
+**We recommend that you see the ["How it works" topic](https://github.com/jipacoding/encrypta/wiki/How-it-Works) before you begin.**
 
 * ### Rotation
   By default, the rotation value is 7. You can change this value. See the example:
