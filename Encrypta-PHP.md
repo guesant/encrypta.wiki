@@ -1,4 +1,4 @@
-# Let's use Encrypta with Php!
+# Let's use Encrypta with PHP!
 
 ## Installation
 First, include Encrypta to your project, with:
