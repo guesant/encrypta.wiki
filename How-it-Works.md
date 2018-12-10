@@ -1,41 +1,27 @@
-Encrypta is an improved version of the Caesar's Cipher.
-
-## Based on Shift Cipher
-The algorithm is based on the displacement cipher.
-
-Let's look at an example:
-```php
-TheAlphabet = "abcdefghi..." // Define the alphabet
-
-strpos("a") = 1 // Get the position of "a" on "TheAlphabet"
+## Goals
+- Supports all alphabets and symbols
+- Bi-directional encryption
 
 
-// Now, move +3 chars...
-"a" + 3 = p(1 + 3)
-"a" + 3 = p(4)
+## Fundamentals
+- [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar_cipher)
+## Algorithm
+Here are the keys to encrypt and decrypt your things.
+* ### Kutter
+  To use Encrypta, you need a Kutter with a random text of 65 characters.
 
-"a" + 3 = "c"
-```
+  EncryptaEngine has a function that can generate it, which is called `randKutter`.
 
-Let's look at the scrambled alphabet:
-```php
-TheAlphabet = "fgceabdih..." // Define random alphabet
+* ### Rotation
+  **Default: 7**
 
-strpos("a") = 5 // Get the position of "a" on "TheAlphabet"
+  Change the order of Kutter
 
-// Now, move +3 chars...
-"a" + 3 = p(5 + 3)
-"a" + 3 = p(8)
+* ### Steps
+  **Default: 2**
 
-"a" + 3 = "i"
-```
-
-
-## Kutter
-To use Encrypta, you need a Kutter. It's a key to encrypt and decrypt your things, with a random text of 65 characters.
-
-EncryptaEngine has a function that can generate it, which is called `randKutter`.
-
+  Sets the number of encrypted threads.
+  For example, if the value is 2, it runs `encrypta(encrypta())`
 ## Initial Use
 It's very easy to use. What you need is your text to be encrypted. So just use the `encrypta` method. 
 
