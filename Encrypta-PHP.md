@@ -67,13 +67,13 @@ For better security, you can define the rotation and encryption steps.
   
   ```php
   // Default Rotation
-  $encrypta->encrypta("a"); // yKYYZtWW
-  $encrypta->encrypta("a", 7); // yKYYZtWW
+  $encryptaEngine->encrypta("a"); // yKYYZtWW
+  $encryptaEngine->encrypta("a", 7); // yKYYZtWW
   ```
 
   ```php
   // Changed Rotation
-  $encrypta->encrypta("a", 8); // 38jHB=PP
+  $encryptaEngine->encrypta("a", 8); // 38jHB=PP
   ```
 
   _Remembering that the result varies according to Kutter_
@@ -83,13 +83,13 @@ For better security, you can define the rotation and encryption steps.
   By default, the value is 2. You can change this value. See the example:
   ```php
   // Default Steps
-  $encrypta->encrypta("a", 7); // yKYYZtWW
-  $encrypta->encrypta("a", 7, 2); // yKYYZtWW
+  $encryptaEngine->encrypta("a", 7); // yKYYZtWW
+  $encryptaEngine->encrypta("a", 7, 2); // yKYYZtWW
   ```
 
   ```php
   // Changed Steps
-  $encrypta->encrypta("a", 7, 3); // toYV=OOMHxgm
+  $encryptaEngine->encrypta("a", 7, 3); // toYV=OOMHxgm
   ```
   _Remembering that the result varies according to Kutter_
 
