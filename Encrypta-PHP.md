@@ -39,7 +39,7 @@ Before use, you need a “Kutter”. Kutter is a key to encrypt and decrypt your
   $encryptaEngine->setKutter("YOUR_KUTTER_HERE");
   ```
 
-## Simple Usage
+## Initial Use
 **Do not forget to set the Kutter.**
 * ### Encrypta
   The use is very simple, only informing the text you get a great result.
