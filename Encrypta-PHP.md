@@ -40,7 +40,7 @@ Before use, you need a “Kutter”. Kutter is a key to encrypt and decrypt your
   ```
 
 ## Simple Usage
-**Do not forget to set the Kutter**
+**Do not forget to set the Kutter.**
 * ### Encrypta
   The use is very simple, only informing the text you get a great result.
   ```php
