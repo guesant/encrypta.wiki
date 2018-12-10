@@ -4,14 +4,16 @@
 
 
 ## Algorithm
-A Encrypta é baseada na [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar_cipher). Mas ela não é segura :/
+Encrypta is based on the [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar_cipher). But it is not safe 😓
 
-* ### Qual a diferença?
-  * ### Deslocamento Aleatório
-    Ao invés de utilizar um alfabeto plano para o deslocamento (abcde...), a Encrypta utiliza um alfabeto aleatório com 65 caractéres-latinos que o usuário pode gerar outro quando quiser. Esse alfabeto é chamado de Kutter.
-  * ### Rotação
-    Você pode definir o índice de rotação, trocando a ordem do Kutter. Esta opção não faz muita diferença 🤷‍♂️
-  * ### Segurança Extra
+* ### What's the difference?
+  * ### Random Shift
+    Instead of using a plain-alphabet for the displacement (abcde...), Encrypta uses a random alphabet with 65 latin-characters. You can generate another one at any time. This alphabet is called Kutter.  
+
+  * ### Rotation
+    You can set the rotation index by changing the order of Kutter. This option does not make much difference 🤷‍♂️
+
+  * ### Extra Security
     Sabemos que a opção anterior não faz direfença
     
 
