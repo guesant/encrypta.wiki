@@ -1,5 +1,12 @@
 # Let's use Encrypta with PHP!
 
+## Requirements
+
+You must fit at least this requirements to use Encrypta:
+
+- PHP >= 5.6
+- Web server (Apache/Nginx/PHP built-in)
+
 ## Installation
 First, include Encrypta to your project, with:
 ```php
