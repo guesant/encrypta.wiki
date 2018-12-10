@@ -1,4 +1,4 @@
-## Welcome to the encrypta wiki!
+## Welcome to the Encrypta Wiki!
 
 Please choose a language:
 * [PHP](Encrypta-PHP)
