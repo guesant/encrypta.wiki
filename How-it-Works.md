@@ -10,7 +10,7 @@ A Encrypta é baseada na [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar
   * ### Deslocamento Aleatório
     Ao invés de utilizar um alfabeto plano para o deslocamento (abcde...), a Encrypta utiliza um alfabeto aleatório com 65 caractéres-latinos que o usuário pode gerar outro quando quiser. Esse alfabeto é chamado de Kutter.
   * ### Rotação
-    Você pode definir o índice de rotação, trocando a ordem do Kutter. Você verá que esta opção não faz muita diferença... 
+    Você pode definir o índice de rotação, trocando a ordem do Kutter. Esta opção não faz muita diferença 🤷‍♂️
   * ### Segurança Extra
     Sabemos que a opção anterior não faz direfença
     
