@@ -4,7 +4,7 @@
 
 
 ## Algorithm
-Encrypta is based on the [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar_cipher). But it is not safe 😓
+Encrypta is based on the [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar_cipher), but her standard mode is not safe 😓.
 
 * ### What's the difference?
   * ### Random Shift
@@ -14,29 +14,20 @@ Encrypta is based on the [Caesar's Chipher](https://en.wikipedia.org/wiki/Caesar
     You can set the rotation index by changing the order of Kutter. This option does not make much difference 🤷‍♂️
 
   * ### Extra Security
-    Sabemos que a opção anterior não faz direfença
-    
-
-
-
-
+    The first step is to encrypt the string with the Kutter set. With `steps = 2`, there is a second encryption, but using the reverse Kutter/String.
 
 ## Arguments
 Here are the keys to encrypt and decrypt your things.
 * ### Kutter
   To use Encrypta, you need a Kutter with a random text of 65 characters.
 
-  EncryptaEngine has a function that can generate it, which is called `randKutter`.
+  _EncryptaEngine has a function that can generate it, which is called `randKutter`._
 
 * ### Rotation
-  **Default: 7**
-
-  Change the order of Kutter
+  _**Default:** 7_
 
 * ### Steps
-  **Default: 2**
-
-  Sets the number of encrypted threads.
+  _**Default:** 2_
 
 ## Initial Use
 * ### Encrypta
@@ -45,7 +36,7 @@ Here are the keys to encrypt and decrypt your things.
   - The first argument being the desired text.
 
 * ### Decrypta
-  Just use the `decrypta` method. 
+  Enter the encrypted text and the function will return the original text. So just use the `decrypta` method. 
   
   - The first argument is the encrypted text.
 
