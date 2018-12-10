@@ -1,1 +1,1 @@
-## Ko
+Encrypta is an improved version of the Caesar's Cipher.
