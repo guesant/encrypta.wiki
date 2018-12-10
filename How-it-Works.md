@@ -23,13 +23,20 @@ Here are the keys to encrypt and decrypt your things.
   Sets the number of encrypted threads.
 
 ## Initial Use
-It's very easy to use. What you need is your text to be encrypted. So just use the `encrypta` method. 
+* ### Encrypta
+  It's very easy to use. What you need is your text to be encrypted. So just use the `encrypta` method. 
 
-- The first argument being the desired text.
+  - The first argument being the desired text.
+
+* ### Decrypta
+  Just use the `decrypta` method. 
+  
+  - The first argument is the encrypted text.
 
 ## Improved Use
-You can set the Rotation and Steps. 
+* ### Encrypta/Decrypta
+  You can set the Rotation and Steps. 
 
-- The first argument being the desired text.
-- The second argument is rotation.
-- The third argument is steps.
+  - The first argument is the text/encrypted-text.
+  - The second argument is rotation.
+  - The third argument is steps.
