@@ -45,8 +45,8 @@ Aqui estão as chaves para des/criptografar usas coisas.
 
 ## Uso Incrementado
 * ### Encrypta/Decrypta
-  You can set the Rotation and Steps. 
-
-  - The first argument is the text/encrypted-text.
-  - The second argument is rotation.
-  - The third argument is steps.
+  Você pode definir a Rotação e os Passos 
+  
+  - O primeiro argumento é o texto normal/criptografado.
+  - O segundo argumento é a rotação.
+  - O terceiro argumento é os passos.
