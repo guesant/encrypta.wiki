@@ -2,6 +2,9 @@
 - Suportar todos os alfabetos e simbolos
 - Criptografia bi-direcional
 
+## Instalação & Uso
+Encrypta está em várias linguagens de programação. Veja [este link](https://github.com/jipacoding/encrypta/wiki/Linguagens-de-Programa%C3%A7%C3%A3o) para ver-las.
+
 ## Algoritmo
 A Encrypta é baseda na [Cifra de César](https://pt.wikipedia.org/wiki/Cifra_de_C%C3%A9sar), mas o modo padrão dela não é seguro 😓.
 
@@ -20,8 +23,7 @@ A Encrypta é baseda na [Cifra de César](https://pt.wikipedia.org/wiki/Cifra_de
     O primeiro passo é criptografar o texto com o Kutter definido. Com `passos = 2`, há uma segunda criptografia, mas usando o reverso de Kutter/String.
 
 
-## Instalação & Uso
-Encrypta está em várias linguagens de programação. Veja [este link](https://github.com/jipacoding/encrypta/wiki/Programming-Languages) para ver-las.
+
 
 ## Contribuir
 Você pode ajudar este projeto reportando bugs e/ou enviando pull requests.
