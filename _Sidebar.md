@@ -1,0 +1,9 @@
+**EN**
+  - [How it Works](https://github.com/jipacoding/encrypta/wiki/How-it-Works)
+  - [Install Encrypta](https://github.com/jipacoding/encrypta/wiki/Programming-Languages)
+    - [PHP](https://github.com/jipacoding/encrypta/wiki/Encrypta-PHP)
+
+**PT-BR**
+  - [Como Funciona](https://github.com/jipacoding/encrypta/wiki/How-it-Works)
+  - [Instalar a Encrypta](https://github.com/jipacoding/encrypta/wiki/Programming-Languages)
+    - [PHP](https://github.com/jipacoding/encrypta/wiki/Encrypta-PHP)
