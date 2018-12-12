@@ -1,4 +1,4 @@
-## Objetivo
+## Objetivos
 - Suportar todos os alfabetos e simbolos
 - Criptografia bi-direcional
 
