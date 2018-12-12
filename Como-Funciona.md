@@ -31,9 +31,9 @@ Aqui estão as chaves para des/criptografar usas coisas.
 * ### Steps
   _**Padrão:** 2_
 
-## Initial Use
+## Uso Inicial
 * ### Encrypta
-  O uso é bem simples, apenas informando o texto, você tem um bom resultado. Use somente o método `encrypta`.
+  O uso é bem simples, apenas informando o texto, você tem um bom resultado. Use o método `encrypta`.
 
   - O primeiro argumento é o texto desejado.
 
@@ -43,7 +43,7 @@ Aqui estão as chaves para des/criptografar usas coisas.
   - O primeiro argumento é o texto criptografado.
 
 
-## Improved Use
+## Uso Incrementado
 * ### Encrypta/Decrypta
   You can set the Rotation and Steps. 
 
