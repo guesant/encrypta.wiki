@@ -3,7 +3,7 @@
 - Criptografia bi-direcional
 
 ## Algoritmo
-A Encrypta é baseda na [Cifra de César](https://en.wikipedia.org/wiki/Caesar_cipher), mas o modo padrão dela não é seguro 😓.
+A Encrypta é baseda na [Cifra de César](https://pt.wikipedia.org/wiki/Cifra_de_C%C3%A9sar), mas o modo padrão dela não é seguro 😓.
 
 * ### Qual a diferença?
   * ### Deslocamento Aleatório
